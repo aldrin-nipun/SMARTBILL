@@ -1,0 +1,32 @@
+[
+  {
+    "name": "AC 1.5 Ton",
+    "watts": 1500,
+    "category": "Cooling",
+    "daily_hours": 6.0
+  },
+  {
+    "name": "Ceiling Fan (x3)",
+    "watts": 225,
+    "category": "Cooling",
+    "daily_hours": 10.0
+  },
+  {
+    "name": "Washing Machine",
+    "watts": 500,
+    "category": "Appliances",
+    "daily_hours": 0.5
+  },
+  {
+    "name": "Washing Machine",
+    "watts": 500,
+    "category": "Appliances",
+    "daily_hours": 0.5
+  },
+  {
+    "name": "device 1",
+    "watts": 120,
+    "category": "Other",
+    "daily_hours": 2.0
+  }
+]
